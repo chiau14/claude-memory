@@ -10,7 +10,7 @@ Claude Code 的記憶，跨 server 同步。每個專案一個資料夾。
 
 ## 新 server 設定
 ```bash
-git clone git@github.com:<帳號>/claude-memory.git ~/claude-memory
+git clone git@github.com:chiau14/claude-memory.git ~/claude-memory
 ~/claude-memory/link.sh <host>        # host 對應 hosts/<host>.conf
 crontab -e   # 加入: */15 * * * * $HOME/claude-memory/sync.sh >> $HOME/claude-memory/.sync.log 2>&1
 ```
