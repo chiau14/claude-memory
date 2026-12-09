@@ -1,0 +1,3 @@
+- [FACodec → MMoFusion feature swap](project_facodec_mmofusion.md) — the main project; full context in the repo's HANDOFF.md; FID instability is the blocking issue
+- [MMoFusion dropout mechanism](feedback_mmofusion_dropout_mechanism.md) — the 60% identity dropout is hardcoded in mmofusion.py:168, not config; identity has two channels
+- [FACodec env setup pitfalls](feedback_facodec_env_setup.md) — pkg_resources/setuptools fix, missing huggingface_hub, keep FACodec/MMoFusion in separate conda envs
